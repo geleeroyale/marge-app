@@ -1,0 +1,15 @@
+@font-face{font-family:"Big Shoulders Display";src:url(fonts/BigShouldersDisplay.ttf);font-weight:100 900;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/WorkSans.ttf);font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--ink:#191512;--stone:#8c7769;--bone:#edc79d;--sienna:#a04f2d;--text:#eee3d4;--soft:#c2b1a2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:500 18px/1.55 "Work Sans",system-ui,sans-serif}
+.stage{height:340px;position:relative;overflow:hidden;background:linear-gradient(var(--stone) calc(100% - 44px),var(--ink) 0)}
+.stage::before{content:"";position:absolute;inset:0 0 44px;background:var(--bone);clip-path:polygon(72% 0,100% 0,100% 100%,30% 100%)}
+.stage img{position:absolute;left:50%;bottom:12px;height:300px;transform:translateX(-50%)}
+main,footer{max-width:680px;margin:0 auto;padding:28px 22px}
+h1,h2{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:1;text-wrap:balance}
+h1{font-size:clamp(42px,9vw,60px);margin:0 0 14px}h2{font-size:28px;margin:40px 0 8px}
+h3{font:700 18px/1.4 "Work Sans",system-ui,sans-serif;margin:24px 0 2px}
+p,ul{margin:0 0 12px}li{margin:0 0 8px}
+a{color:var(--bone);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+footer{color:var(--soft);font-size:16px;border-top:1px solid #3a302a}footer a{margin-right:20px}
